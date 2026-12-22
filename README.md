@@ -1,6 +1,6 @@
 # Bulgarian Christmas Ornaments
 
-3D-printable Christmas tree ornaments inspired by Bulgarian architecture. The print plates are optimized for Bambu Lab printers.
+3D-printable Christmas tree ornaments inspired by Bulgarian architecture.
 
 ## Buildings and monuments
 
@@ -12,9 +12,9 @@
 
 ## Files
 
-Each model has its own folder with print plates (`.3mf`), individual parts (`stl/`), and a `previews/` folder with images and an interactive 3D viewer (`interactive_viewer.html`).
+Each model has its own folder with print plates (`.3mf`) optimized for Bambu Lab printers, individual parts (`stl/`), and a `previews/` folder with images and an interactive 3D viewer (`interactive_viewer.html`).
 
-## Instagram
+## Videos
 
 1. [Druzhba blocks 67 and 68](https://www.instagram.com/reel/Dg7oSI3RWAb)
 2. [NDK and Buzludzha](https://www.instagram.com/reel/DhF67Vbxlpm)
