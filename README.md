@@ -12,10 +12,10 @@
 
 ## Files
 
-Each model has its own folder with print plates (`.3mf`), individual parts (`stl/`), preview images (`previews/`), and an interactive 3D viewer (`interactive_viewer.html`). Each folder also includes a photo of the finished ornament.
+Each model has its own folder with print plates (`.3mf`), individual parts (`stl/`), preview images (`previews/`), and an interactive 3D viewer (`interactive_viewer.html`).
 
 ## Instagram
 
 1. [Druzhba blocks 67 and 68](https://www.instagram.com/reel/Dg7oSI3RWAb)
 2. [NDK and Buzludzha](https://www.instagram.com/reel/DhF67Vbxlpm)
-3. Alexander Nevsky Cathedral and Shipka — ...
+3. Alexander Nevsky Cathedral and Shipka
