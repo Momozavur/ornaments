@@ -10,16 +10,16 @@
   <th width="50%" align="center"><a href="ndk/">NDK</a> &amp; <a href="buzludzha/">Buzludzha</a></th>
 </tr>
 <tr>
-  <td width="50%" align="center"><a href="druzhba_67_68/previews/druzhba_67_68.jpg"><img src=".github/thumbnails/druzhba_67_68.jpg" width="100%" alt="Druzhba blocks 67 and 68"></a></td>
-  <td width="50%" align="center"><a href="ndk/previews/ndkbuzludzha.jpg"><img src=".github/thumbnails/ndkbuzludzha.jpg" width="100%" alt="National Palace of Culture and Buzludzha Monument"></a></td>
+  <td width="50%" align="center"><a href="druzhba_67_68/previews/druzhba_67_68.jpg"><img src="druzhba_67_68/previews/druzhba_67_68.jpg" width="100%" alt="Druzhba blocks 67 and 68"></a></td>
+  <td width="50%" align="center"><a href="ndk/previews/ndkbuzludzha.jpg"><img src="ndk/previews/ndkbuzludzha.jpg" width="100%" alt="National Palace of Culture and Buzludzha Monument"></a></td>
 </tr>
 <tr>
   <th width="50%" align="center"><a href="nevsky/">Alexander Nevsky</a></th>
   <th width="50%" align="center"><a href="shipka/">Shipka</a></th>
 </tr>
 <tr>
-  <td width="50%" align="center"><a href="nevsky/previews/nevsky.jpg"><img src=".github/thumbnails/nevsky.jpg" width="100%" alt="Alexander Nevsky Cathedral"></a></td>
-  <td width="50%" align="center"><a href="shipka/previews/shipka.jpg"><img src=".github/thumbnails/shipka.jpg" width="100%" alt="Shipka Monument of Freedom"></a></td>
+  <td width="50%" align="center"><a href="nevsky/previews/nevsky.jpg"><img src="nevsky/previews/nevsky.jpg" width="100%" alt="Alexander Nevsky Cathedral"></a></td>
+  <td width="50%" align="center"><a href="shipka/previews/shipka.jpg"><img src="shipka/previews/shipka.jpg" width="100%" alt="Shipka Monument of Freedom"></a></td>
 </tr>
 </table>
 
