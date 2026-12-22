@@ -31,4 +31,4 @@ Each model has its own folder with print plates (`.3mf`) optimized for Bambu Lab
 
 1. [Druzhba blocks 67 and 68](https://www.instagram.com/reel/Dg7oSI3RWAb)
 2. [NDK and Buzludzha](https://www.instagram.com/reel/DhF67Vbxlpm)
-3. Alexander Nevsky Cathedral and Shipka
+3. [Alexander Nevsky Cathedral and Shipka](https://www.instagram.com/p/DhQYdSsxGJy/)
