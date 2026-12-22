@@ -4,11 +4,11 @@
 
 ## Buildings and monuments
 
-- [Druzhba residential blocks 67 and 68](druzhba_67_68/)
-- [National Palace of Culture (NDK)](ndk/)
-- [Buzludzha Monument](buzludzha/)
-- [Alexander Nevsky Cathedral](nevsky/)
-- [Shipka Monument of Freedom](shipka/)
+| [Druzhba blocks 67 and 68](druzhba_67_68/) | [National Palace of Culture (NDK)](ndk/) and [Buzludzha Monument](buzludzha/) |
+|:---:|:---:|
+| ![Druzhba blocks 67 and 68](druzhba_67_68.jpg) | ![NDK and Buzludzha](ndkbuzludzha.jpg) |
+| **[Alexander Nevsky Cathedral](nevsky/)** | **[Shipka Monument of Freedom](shipka/)** |
+| ![Alexander Nevsky Cathedral](nevsky.jpg) | ![Shipka Monument](shipka.jpg) |
 
 ## Files
 
